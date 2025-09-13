@@ -1,0 +1,84 @@
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  min-height: 25vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+}
+
+.pokemon-list {
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+
+.pokemon-detail {
+  width: 50%;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.pokemon-logo {
+  /*height: 40vmin;*/
+  pointer-events: none;
+  width: 30vmin;
+}
+
+.battle-tournament-logo {
+  /*height: 40vmin;*/
+  pointer-events: none;
+  width: 40vmin;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px; /* Adjust the gap between buttons as needed */
+}
+
+/* Blue Button for "1v1 Battle", "Tournament Battle", "Settings", and "Save" */
+.blue-button {
+  background-color: #0a6bff;
+  border-radius: 4px;
+  border: 0;
+  box-shadow: rgba(1,60,136,.5) 0 -1px 3px 0 inset,rgba(0,44,97,.1) 0 3px 6px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex; /* Use flexbox */
+  align-items: center; /* Center vertically */
+  justify-content: center; /* Center horizontally */
+  font-family: "Space Grotesk",-apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  margin: 1em;
+  min-height: 50px;
+  padding: 16px 20px;
+  position: relative;
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  transition: all .2s cubic-bezier(.22, .61, .36, 1);
+  width: 10em; /* Remove this if we want buttons to be different widths - Brian */
+}
+
+.blue-button:hover {
+  background-color: #065dd8;
+  transform: translateY(-2px);
+}
+
+@media (min-width: 768px) {
+  .blue-button {
+    padding: 16px 44px;
+    min-width: 150px;
+  }
+}

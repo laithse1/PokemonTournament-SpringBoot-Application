@@ -1,0 +1,12 @@
+/*.battle-log-container.top-shadow::before {*/
+/*    display: block;*/
+/*}*/
+
+/*.battle-log-container.bottom-shadow::after {*/
+/*    display: block;*/
+/*}*/
+
+.battle-log-container::before,
+.battle-log-container::after {
+    display: none;
+}

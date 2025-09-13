@@ -1,0 +1,14 @@
+id,name,type,max_hp,current_hp,attack,defense,special_attack,special_defense,speed,seed
+1,Abra,Psychic,25,25,20,15,105,55,90,0
+2,Bulbasaur,Grass,45,45,49,49,65,65,45,0
+3,Butterfree,Bug,60,60,45,50,90,80,70,0
+4,Charmander,Fire,39,39,52,43,60,50,65,0
+5,Ditto,Normal,48,48,48,48,48,48,48,0
+6,Geodude,Rock,40,40,80,100,30,30,20,0
+7,Jigglypuff,Normal,115,115,45,20,45,25,20,0
+8,Lapras,Water,130,130,85,80,85,95,60,0
+9,Mew,Psychic,100,100,100,100,100,100,100,0
+10,Pikachu,Electric,35,35,55,40,50,50,90,0
+11,Slowpoke,Water,90,90,65,65,40,40,15,0
+12,Snorlax,Normal,160,160,110,65,65,110,30,0
+13,Squirtle,Water,44,44,48,65,50,64,43,0

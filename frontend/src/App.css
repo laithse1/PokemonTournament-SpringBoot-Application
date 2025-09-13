@@ -1,0 +1,37 @@
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.App-header a {
+  color: #61dafb;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.App-header a:hover {
+  color: #21a1f1;
+}
+
+.pokemon-list {
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+
+.pokemon-detail {
+  width: 50%;
+  /*float: right;*/
+  /*padding: 10px;*/
+}
+
+.battle-page,
+.tournament-page {
+  padding: 20px;
+}

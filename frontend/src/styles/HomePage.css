@@ -1,0 +1,29 @@
+.home-page {
+  margin: 20px;
+  padding: 20px;
+}
+
+.home-page h2 {
+  color: #333;
+  text-align: center;
+}
+
+.instruction {
+  text-align: center;
+  color: #0078d4;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.content-container {
+  display: flex;
+  gap: 20px;
+}
+
+.pokemon-list {
+  flex: 1;
+}
+
+.pokemon-detail {
+  flex: 2;
+}

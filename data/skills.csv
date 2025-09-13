@@ -1,0 +1,86 @@
+id,name,type,damage_level,pokemon_id
+1,Mega Punch,attack,1,1
+2,Mega Kick,attack,2,1
+3,Seismic Toss,attack,3,1
+4,Psychic,attack,6,1
+5,Tackle,attack,1,2
+6,Vine Whip,attack,2,2
+7,Razor Leaf,attack,3,2
+8,Leaf Storm,attack,6,2
+9,Poison,attack,0,3
+10,Gust,attack,1,3
+11,Whirlwind,attack,2,3
+12,Solar Beam,attack,6,3
+13,Attack,attack,1,4
+14,Scratch,attack,2,4
+15,Ember,attack,3,4
+16,Flamethrower,attack,6,4
+17,Transform,attack,0,5
+18,Tackle,attack,1,6
+19,Rock Throw,attack,2,6
+20,Earth Quake,attack,3,6
+21,Rock Slide,attack,6,6
+22,Sharpie,attack,0,5
+23,Sing,attack,1,5
+24,Pound,attack,2,5
+25,Double Slap,attack,10,5
+26,Mist,attack,1,8
+27,Ice Shard,attack,2,8
+28,Ice Beam,attack,3,8
+29,Sheer Cold,attack,6,8
+30,Charm,attack,0,9
+31,Pound,attack,1,9
+32,Imprison,attack,2,9
+33,Psychic,attack,15,9
+34,Growl,attack,1,10
+35,Tail Whip,attack,2,10
+36,Thunder Shock,attack,3,10
+37,Thunder,attack,6,10
+38,Tackle,attack,1,11
+39,Curse,attack,2,11
+40,Confusion,attack,3,11
+41,Heal Pulse,defense,0,11
+42,Rest,attack,0,12
+43,Snore,attack,6,12
+44,Attack,attack,1,13
+45,Water Gun,attack,3,13
+46,Hydro Pump,attack,6,13
+47,Endure,defense,1,1
+48,Block,defense,2,1
+49,Protect,defense,3,1
+50,Endure,defense,1,2
+51,Block,defense,2,2
+52,Protect,defense,3,2
+53,Endure,defense,1,3
+54,Block,defense,2,3
+55,Protect,defense,3,3
+56,Endure,defense,1,4
+57,Block,defense,2,4
+58,Protect,defense,3,4
+59,Endure,defense,1,5
+60,Block,defense,2,5
+61,Protect,defense,3,5
+62,Endure,defense,1,6
+63,Block,defense,2,6
+64,Protect,defense,3,6
+65,Endure,defense,1,7
+66,Block,defense,2,7
+67,Protect,defense,3,7
+68,Endure,defense,1,8
+69,Block,defense,2,8
+70,Protect,defense,3,8
+71,Endure,defense,1,9
+72,Block,defense,2,9
+73,Protect,defense,3,9
+74,Endure,defense,1,10
+75,Block,defense,2,10
+76,Protect,defense,3,10
+77,Endure,defense,1,11
+78,Block,defense,2,11
+79,Protect,defense,3,11
+80,Endure,defense,1,12
+81,Block,defense,2,12
+82,Protect,defense,3,12
+83,Endure,defense,1,13
+84,Block,defense,2,13
+85,Protect,defense,3,13

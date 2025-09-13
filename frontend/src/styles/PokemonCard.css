@@ -1,0 +1,125 @@
+.pokemon-card {
+    border: 2px solid #000;
+    width: 300px;
+    margin: 20px;
+    font-family: 'Arial', sans-serif;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.pokemon-card-icon {
+    margin-bottom: 10px;
+}
+
+.type-none {
+    color: dodgerblue;
+    background-color: white;
+}
+
+.type-normal {
+    background-color: gray;
+}
+
+.type-fire {
+    background-color: red;
+}
+
+.type-water {
+    background-color: cornflowerblue;
+}
+
+.type-electric {
+    background-color: yellow;
+    color: black;
+}
+
+.type-grass {
+    background-color: green;
+}
+
+.type-ice {
+    background-color: lightblue;
+    color: black;
+}
+
+.type-fighting {
+    background-color: firebrick;
+}
+
+.type-poison {
+    background-color: purple;
+}
+
+.type-ground {
+    background-color: sandybrown;
+}
+
+.type-flying {
+    background-color: skyblue;
+    color: black;
+}
+
+.type-psychic {
+    background-color: pink;
+    color: black;
+}
+
+.type-bug {
+    background-color: yellowgreen;
+}
+
+.type-rock {
+    background-color: saddlebrown;
+}
+
+.type-ghost {
+    background-color: darkviolet;
+}
+
+.type-dragon {
+    background-color: darkorange;
+}
+
+.type-dark {
+    background-color: black;
+}
+
+.type-steel {
+    background-color: silver;
+    color: black;
+}
+
+.type-fairy {
+    background-color: lightpink;
+    color: black;
+}
+
+.pokemon-card-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+
+.pokemon-card-details {
+    margin-top: 10px;
+}
+
+.pokemon-card-skill {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+
+.pokemon-card-info {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.card-description {
+    margin-top: 10px;
+    font-style: italic;
+}
